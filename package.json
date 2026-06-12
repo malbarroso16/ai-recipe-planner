@@ -1,0 +1,26 @@
+{
+  "name": "recipe-planner",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build:shared": "tsc -p packages/shared",
+    "dev:api": "tsx watch packages/api/src/index.ts",
+    "cli": "tsx --tsconfig packages/cli/tsconfig.json packages/cli/src/index.tsx",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^25.9.2",
+    "eslint": "^10.4.1",
+    "prettier": "^3.8.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.60.1",
+    "vitest": "^4.1.8"
+  }
+}
